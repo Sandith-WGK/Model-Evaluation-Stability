@@ -1,0 +1,15 @@
+# R history and workspace
+.Rhistory
+.RData
+.Ruserdata
+
+# RStudio files
+.Rproj.user/
+
+# Packages and directories
+.Renviron
+.Rprofile
+
+# OS files
+Thumbs.db
+.DS_Store
